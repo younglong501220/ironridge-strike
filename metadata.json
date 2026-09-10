@@ -1,0 +1,6 @@
+{
+  "name": "Contra Mini",
+  "description": "A classic 8-bit NES-style Contra side-scrolling shooter with 8-directional aiming, spread weapon powerups, synthesized audio, and retro action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
