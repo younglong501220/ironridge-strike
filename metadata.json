@@ -1,6 +1,5 @@
 {
-  "name": "Contra Mini",
-  "description": "A classic 8-bit NES-style Contra side-scrolling shooter with 8-directional aiming, spread weapon powerups, synthesized audio, and retro action.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "鐵嶺突擊兵 Ironridge Strike",
+  "description": "鐵嶺突擊兵：8-bit 橫向捲軸射擊遊戲，八方向瞄準、散彈強化道具、合成音效。",
+  "requestFramePermissions": []
 }

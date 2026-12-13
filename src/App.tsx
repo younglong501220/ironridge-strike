@@ -141,10 +141,10 @@ export default function App() {
             </span>
             <div>
               <h1 className="text-xl sm:text-2xl font-black tracking-wider uppercase bg-gradient-to-r from-red-500 via-amber-400 to-red-500 bg-clip-text text-transparent font-mono">
-                CONTRA 迷你魂斗羅
+                鐵嶺突擊兵
               </h1>
               <p className="text-[11px] text-zinc-400 font-mono hidden sm:block">
-                8-Bit NES Style Side-Scrolling Arcade Shooter
+                8-Bit Side-Scrolling Arcade Shooter
               </p>
             </div>
           </div>

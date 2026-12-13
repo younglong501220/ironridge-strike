@@ -36,7 +36,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
   // Local storage high score
   const [highScore, setHighScore] = useState<number>(() => {
     try {
-      const saved = localStorage.getItem('contra_mini_highscore');
+      const saved = (localStorage.getItem('ironridge_strike_highscore') ?? localStorage.getItem('contra_mini_highscore'));
       return saved ? parseInt(saved, 10) || 0 : 0;
     } catch {
       return 0;
@@ -553,7 +553,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
           highScoreRef.current = player.score;
           setHighScore(player.score);
           try {
-            localStorage.setItem('contra_mini_highscore', player.score.toString());
+            localStorage.setItem('ironridge_strike_highscore', player.score.toString());
           } catch {
             // ignore
           }
@@ -791,7 +791,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
         ctx.fillStyle = '#e74c3c';
       });
 
-      // Render Player (Bill Rizer)
+      // Render Player (strike trooper)
       if (player.invincibleTimer % 6 < 3) {
         const ph = player.crouching ? 26 : 46;
         const py = player.crouching ? player.y + 20 : player.y;
@@ -805,8 +805,8 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
         ctx.fillStyle = '#1c2833';
         ctx.fillRect(player.x + 2, py + ph - 6, player.w - 4, 6);
 
-        // Muscular Bare Torso
-        ctx.fillStyle = '#f39c12';
+        // Olive vest
+        ctx.fillStyle = '#6b8e3a';
         ctx.fillRect(player.x + 4, py + 8, player.w - 8, ph - 24);
 
         // Ammo Harness Bandolier
@@ -821,8 +821,8 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
         ctx.fillStyle = '#e67e22';
         ctx.fillRect(player.x + 4, py + 2, player.w - 8, 8);
 
-        // Red Bandana (Classic Contra Iconography)
-        ctx.fillStyle = '#e74c3c';
+        // Blue field cap
+        ctx.fillStyle = '#2e86de';
         ctx.fillRect(player.x + 2, py, player.w - 4, 6);
         // Bandana tail fluttering
         const bandTailX = player.facing > 0 ? player.x - 4 : player.x + player.w;
@@ -897,7 +897,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
       ctx.fillText(`SCORE: ${player.score.toString().padStart(6, '0')}`, 18, 26);
       ctx.fillText(`HI: ${highScoreRef.current.toString().padStart(6, '0')}`, 200, 26);
 
-      // Lives counter (classic Contra icon badge)
+      // Lives counter (icon badge)
       ctx.fillText(`LIVES:`, 340, 26);
       for (let l = 0; l < Math.max(0, player.lives); l++) {
         ctx.fillStyle = '#2980b9';
@@ -969,7 +969,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
     >
       <canvas
         ref={canvasRef}
-        id="contra-canvas"
+        id="strike-canvas"
         width={CANVAS_WIDTH}
         height={CANVAS_HEIGHT}
         className="w-full h-full block image-pixelated cursor-crosshair"
