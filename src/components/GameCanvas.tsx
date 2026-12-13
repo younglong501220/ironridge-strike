@@ -963,7 +963,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
     <div
       ref={containerRef}
       id="game-canvas-wrapper"
-      className={`relative w-full max-w-4xl aspect-[800/450] bg-black rounded-lg overflow-hidden border-4 border-zinc-800 shadow-[0_0_35px_rgba(231,76,60,0.3)] select-none ${
+      data-lf="frame" className={`relative w-full max-w-4xl aspect-[800/450] bg-black rounded-lg overflow-hidden border-4 border-zinc-800 shadow-[0_0_35px_rgba(231,76,60,0.3)] select-none ${
         crtFilter ? 'crt-scanline' : ''
       }`}
     >

@@ -112,7 +112,7 @@ export const VirtualControls: React.FC<VirtualControlsProps> = ({
       </div>
 
       {/* Touch/Mouse On-Screen Controller (Visible on touch/small screens or expandable) */}
-      <div className="grid grid-cols-2 gap-4 bg-zinc-950/80 border border-zinc-800/80 rounded-xl p-3 sm:p-4 shadow-xl">
+      <div data-lf="controls" className="grid grid-cols-2 gap-4 bg-zinc-950/80 border border-zinc-800/80 rounded-xl p-3 sm:p-4 shadow-xl">
         {/* D-Pad (Left side) */}
         <div className="flex flex-col items-center justify-center">
           <div className="text-[11px] font-mono uppercase tracking-wider text-zinc-400 mb-2 font-semibold">
